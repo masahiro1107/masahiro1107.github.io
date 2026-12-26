@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: #14173c; font: 16px/1.9 "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; overflow-wrap: anywhere; }
+header, main, footer { max-width: 640px; margin: 0 auto; padding: 0 20px; }
+header { display: flex; align-items: center; gap: 12px; padding-top: 24px; font-weight: 700; }
+header img { border-radius: 10px; }
+h1 { margin: 32px 0 16px; font-size: 26px; line-height: 1.4; }
+h2 { margin: 32px 0 4px; font-size: 17px; line-height: 1.6; }
+p { margin: 0; }
+a { color: #b3124f; text-underline-offset: 3px; }
+.date { margin-top: 32px; color: #50547d; }
+footer { margin-top: 56px; padding-bottom: 48px; color: #50547d; font-size: 14px; }
+nav { display: flex; flex-wrap: wrap; gap: 0 20px; padding-top: 16px; border-top: 1px solid #d5d7ea; }
+nav a { padding: 10px 0; }
+nav a[aria-current] { color: inherit; text-decoration: none; font-weight: 700; }
